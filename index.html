@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div>
+        <div class="w-[90%] m-auto">
+            <div class="flex flex-col gap-2 w-[200px]">
+             <input id="font" min="10" max="48" type="range">
+            <input id="bg" type="color">
+            <input id="text" type="color">
+            </div>
+            <div class="content">
+                <h1 id="title" class="text-3xl text-center mt-10">Theme changer</h1>
+                <p id="lorem" class="mt-5 text-center">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolores, quaerat. </p>
+            </div>
+        </div>
+    </div>
+    <script src="./app.js"></script>
+</body>
+</html>
